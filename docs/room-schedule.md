@@ -75,7 +75,7 @@ A fifth room joins the lineup. It is **not** included in the four-room tables ab
 - **Reset time:** 15 minutes (the 30-minute game doesn't need the core rooms' 30-minute reset)
 - **Per-room cycle:** 45 minutes (30-minute game + 15-minute reset)
 - **Cost:** $25/person (the other four are $35)
-- **Players:** 2–6 for Eight Tiny Reindeer (client, November 23, 2026); the other four hold 2–8. The size can change with each season's room, so confirm it at each rotation. Blackwell's Sacrifice held 2–8.
+- **Players:** 2–4 for Eight Tiny Reindeer (client, December 6, 2026; it was 2–6 until testing showed more than 4 is too many, since the room is cut in thirds); the other four hold 2–8. The size can change with each season's room, so confirm it at each rotation. Blackwell's Sacrifice held 2–8.
 - **Theme:** Rotates each season — limited-time runs of ~8 weeks
 
 **Rotation schedule:**
