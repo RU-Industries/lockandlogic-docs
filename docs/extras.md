@@ -199,3 +199,12 @@ A Gift Cards page and homepage feature so customers can buy digital gift cards o
 - A "Give the Gift of Escape" feature on the homepage, below the special event
 - A "Gift Cards" link in the site menu and footer
 - Live on the site November 18
+
+## Audio Version of the Monthly Report
+
+Each monthly report now has a short audio version, so the owners can listen to the month's numbers instead of reading the charts. Added in December after launch; not part of the original proposal.
+
+- A "Listen to this report" player at the top of each month's report that plays right on the page, phone included
+- A script written to be heard, not the page read aloud: rounded numbers, no tables, about 3 minutes, ending with the next steps
+- The same script as text under the player ("Read the audio version") for anyone who'd rather read it
+- Read in a natural AI voice; first one live with the December report on December 10
