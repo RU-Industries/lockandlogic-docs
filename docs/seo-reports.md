@@ -6,6 +6,176 @@ Newest report first. Each one is a snapshot; ask your developer any time for cur
 
 ---
 
+## December 2026 — Third month open
+
+**Covers November 10 to December 9, 2026.** Comparisons are with the November report.
+
+### The short version
+
+- **61 bookings this month (≈ $8,390), your best month yet**, up from 50 (≈ $4,840). The opening month had 57.
+- **The Forgotten God's first month: 24 bookings**, almost level with Grandma Betty's (25).
+- **Eight Tiny Reindeer is off to a slow start**: 3 bookings since it opened on November 27. It runs until January 17, so there's still time to push it. See [What's next](#whats-next-december).
+- **45 Google reviews, all 5 stars**, up from 32, and every one has a reply.
+- **More people found you on Google without knowing your name.** Clicks from *escape room pottstown* and similar searches rose by more than half.
+- **We can see where online bookings come from again.** Since November 16, every online booking has its source: 24 of 38 came from Google and 2 from ChatGPT.
+- **The site was up the whole month**, and all 8 enquiry emails arrived.
+
+<StatTiles :tiles="[
+  { label: 'Bookings', value: '61', was: 'was 50' },
+  { label: 'Google reviews', value: '45 ★5.0', was: 'was 32' },
+  { label: 'Website visitors', value: '691', was: 'was 516' },
+  { label: 'Clicks from Google', value: '342', was: 'was 293' },
+  { label: 'Visits from ChatGPT', value: '44', was: 'was 19' },
+  { label: 'Site uptime', value: '100%', note: 'no outages' },
+]" />
+
+### Bookings
+
+<BarList title="Bookings by week (when the booking was made)" :rows="[
+  { label: 'Nov 10–16', value: 16 },
+  { label: 'Nov 17–23', value: 8 },
+  { label: 'Nov 24–30', value: 18 },
+  { label: 'Dec 1–7', value: 17 },
+  { label: 'Dec 8–9 (2 days)', value: 2 },
+]" />
+
+<BarList title="Bookings by room" :rows="[
+  { label: 'Grandma Betty\'s Secret Recipe', value: 25 },
+  { label: 'The Forgotten God', value: 24 },
+  { label: 'The Initiation', value: 9 },
+  { label: 'Eight Tiny Reindeer (Holiday Room, opened Nov 27)', value: 3 },
+]" />
+
+53 were booked online and 8 at the front desk. Thanksgiving week was the busiest. Counts are from Bookeo; 3 cancelled bookings aren't counted. The Re-book 10% code was used 5 times.
+
+**Gift cards:** 6 were bought online this month ($210). The Gift Cards page went up on November 18. Gift card sales aren't in the booking total above.
+
+**Where online bookings came from** (since November 16, when the tracking fix took hold):
+
+<BarList title="Online bookings by source, Nov 16 – Dec 9" :rows="[
+  { label: 'Google', value: 24 },
+  { label: 'Typed the address / bookmarks', value: 12 },
+  { label: 'ChatGPT', value: 2 },
+]" />
+
+Last month we couldn't say where most bookings came from. That's fixed: all 38 online bookings since November 16 have a source.
+
+### Google Maps
+
+You now have **45 reviews, all 5 stars** (32 last month), and you've replied to every one. That's 13 new reviews in a month.
+
+**Your Google profile in November** (October in brackets):
+
+<StatTiles :tiles="[
+  { label: 'Profile views', value: '1,210', was: 'was 1,137' },
+  { label: 'Website clicks', value: '285', was: 'was 246' },
+  { label: 'Direction requests', value: '117', was: 'was 128' },
+  { label: 'Calls', value: '14', was: 'was 11' },
+]" />
+
+<BarList title="What people searched when your profile showed up (November)" :rows="[
+  { label: 'escape room', value: 201, note: 'was 141' },
+  { label: 'escape room near me', value: 87, note: 'was 67' },
+  { label: 'escape rooms near me', value: 70, note: 'was 52' },
+  { label: 'things to do pottstown pa', value: 30 },
+  { label: 'lock & logic, shoemaker road, pottstown, pa', value: 22 },
+]" />
+
+**The searches that bring new customers keep growing.** *Escape room* on its own showed your profile 201 times, up from 141.
+
+### Google Search
+
+<StatTiles :tiles="[
+  { label: 'Clicks from Google', value: '342', was: 'was 293' },
+  { label: 'Times you appeared', value: '1,758', was: 'was 1,238' },
+  { label: 'Click rate', value: '19%', was: 'was 24%' },
+  { label: 'Average position', value: '10.8', was: 'was 6.4' },
+]" />
+
+**More clicks, and you're showing up far more often.** As last month, Google is testing the site in broader searches, mostly on computers, where you appear further down the page. That pulls the average position and click rate down while the clicks keep rising.
+
+<BarList title="Searches that brought clicks, other than your name (Nov 8 – Dec 7)" :rows="[
+  { label: 'escape room pottstown pa', value: 37, note: 'was 27; average position 1.1' },
+  { label: 'pottstown escape room', value: 19, note: 'was 10; average position 1.0' },
+  { label: 'escape room pottstown', value: 19, note: 'was 11; average position 1.0' },
+  { label: 'escape room near me', value: 13, note: 'was 10; average position 9.5' },
+  { label: 'escape rooms near me', value: 6, note: 'was 7; average position 7.2' },
+  { label: 'escape room', value: 3, note: 'was 8; average position 8.9' },
+]" />
+
+You're first on Google for every *escape room + Pottstown* search, and those three searches brought 75 clicks, up from 48. Your name (*lock and logic pottstown*) brought 115 (122 last month). *Escape room near me* slipped down the page (position 9.5, from 5.8); more reviews and fresh Google posts are what move that.
+
+**Christmas is showing up, unlike Halloween.** Eight Tiny Reindeer's page appeared in Google searches 34 times and got 2 clicks. Blackwell's got none all season. The Gift Cards page appeared 73 times, at position 2.3.
+
+### AI assistants
+
+- **ChatGPT** (*"escape room pottstown pa"*): lists Lock & Logic first, with 5 stars, your address and phone, all three 60-minute rooms at $35, Eight Tiny Reindeer (2–4 players, $25), and Tesla's Workshop as coming soon. Its last word: try Lock & Logic first if you're in Pottstown.
+- **ChatGPT sent 44 visits** (19 last month) and **2 bookings**.
+
+### Where website visitors came from
+
+<BarList title="Visits, Nov 10 – Dec 9" :rows="[
+  { label: 'Google and other search engines', value: 512 },
+  { label: 'Typed the address / bookmarks', value: 417 },
+  { label: 'Source not recorded', value: 76 },
+  { label: 'ChatGPT', value: 44 },
+  { label: 'Facebook & Instagram', value: 40 },
+  { label: 'Morty (escape-room app)', value: 14 },
+  { label: 'Epicurean Club email newsletter', value: 13 },
+  { label: 'Business card QR code', value: 5 },
+]" />
+
+- **691 people visited the site**, up from 516.
+- **The Epicurean Club's email newsletter sent 13 visits**: their Thanksgiving and December emails link to your site. Free promotion worth a thank-you.
+- **Fewer visits were missing a source**: 76, down from 156.
+
+### Site health
+
+<StatTiles :tiles="[
+  { label: 'Uptime', value: '100%', note: 'checked every 3 minutes' },
+  { label: 'Nightly backups', value: '29 / 30', note: 'see below' },
+  { label: 'Enquiry emails delivered', value: '8 / 8', note: '0 bounced' },
+  { label: 'Newsletter signups', value: '1', was: 'was 0' },
+]" />
+
+- **No alerts this month.** The site, the database and the newsletter connection stayed up the whole time.
+- **Backups are real.** We opened the latest one and checked it holds your 28 FAQs, announcements, pop-ups and form submissions. GitHub, which runs the nightly backup, skipped one night in early December; the next night's backup ran normally, and nothing was lost (each backup is a full copy).
+- **The newsletter got its first real signup since September** (November 26), and it reached Mailchimp.
+- **New check: enquiry emails.** Every morning we now check that the site is still allowed to send your enquiry emails, so a problem would be caught within a day instead of when enquiries stop arriving.
+
+### Security and software updates
+
+We updated the site's software packages on November 19 and December 8. The December update was tested on a private copy of the site before it went live.
+
+| Package | What it does for your site | Was | Now |
+|---|---|---|---|
+| Astro | Builds the website | 7.3.8 | 7.4.14 |
+| Astro Vercel adapter | Runs the site on Vercel, your web host | 11.0.20 | 11.0.22 |
+| Supabase | Connects to the database (FAQs, forms, announcements) | 2.119 | 2.120 |
+| Resend | Sends enquiry emails to your inbox | 6.37 | 6.42 |
+| Vitest | Runs the automated checks before every update | 5.1.0 | 5.1.2 |
+| Playwright | Tests the admin login in a real browser | 1.65.0 | 1.65.2 |
+
+The 2 warnings from last month are fixed. GitHub now flags one other tool (*tar*, which unpacks files) with 22 warnings. It only runs while the site is being built, so visitors can't reach it, and the fix needs an update its maker hasn't released yet. We're checking it again on December 15.
+
+### Fixed and improved this month
+
+- **Eight Tiny Reindeer is open and bookable**, with the right group size (2–4 players) everywhere: the room page, booking page, Event Space, FAQ and what AI assistants read.
+- **Gift Cards page** with a menu link and a homepage promo, so people can buy Bookeo gift vouchers from the site.
+- **Booking sources fixed**: Analytics records where every online booking came from again.
+- **Holiday hours on Google**: Black Friday week, your December party and holiday hours, and New Year's Eve and Day.
+- **Facebook and Bing** show the right hours, including closed Tuesdays.
+- **Google's room listings**: fixed an error on the retired Blackwell's page; Google confirmed the fix on November 16.
+- **Phones**: fixed a homepage photo that let the page slide sideways.
+
+### What's next {#whats-next-december}
+
+1. **Push Eight Tiny Reindeer before January 17.** Post on your Google profile and Facebook with a photo and a link to the room page (*Christmas escape room in Pottstown*).
+2. **Gift cards for Christmas.** A post linking to the Gift Cards page before December 20 catches last-minute shoppers.
+3. **Keep the reviews coming.** 45 five-star reviews is a strong lead, and new reviews help with *escape room near me*, which slipped this month.
+
+---
+
 ## November 2026 — Second month open
 
 **Covers October 11 to November 9, 2026.** Comparisons are with the October report.
