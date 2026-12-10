@@ -3,6 +3,7 @@ import Layout from './Layout.vue'
 import StatTiles from './components/StatTiles.vue'
 import BarList from './components/BarList.vue'
 import RankJourney from './components/RankJourney.vue'
+import ReportAudio from './components/ReportAudio.vue'
 import './style.css'
 
 export default {
@@ -13,5 +14,6 @@ export default {
     app.component('StatTiles', StatTiles)
     app.component('BarList', BarList)
     app.component('RankJourney', RankJourney)
+    app.component('ReportAudio', ReportAudio)
   },
 }

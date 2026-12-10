@@ -2,13 +2,53 @@
 
 > A monthly look at how Lock & Logic is doing online: bookings, how people find you on Google, Google Maps and AI assistants like ChatGPT, and the behind-the-scenes upkeep that keeps the site safe and working.
 
-Newest report first. Each one is a snapshot; ask your developer any time for current numbers. Until October these were search-only reports, so September covers Google and AI search.
+Newest report first. Each one is a snapshot; ask your developer any time for current numbers. From December on, each report also has a short audio version you can listen to. Until October these were search-only reports, so September covers Google and AI search.
 
 ---
 
 ## December 2026 — Third month open
 
 **Covers November 10 to December 9, 2026.** Comparisons are with the November report.
+
+<ReportAudio src="/audio/report-2026-12.mp3" :minutes="3" />
+
+::: details Read the audio version
+This is Lock and Logic's December report. It covers November tenth to December ninth.
+
+The big news first: this was your best month yet. You had sixty-one bookings, worth about eight thousand four hundred dollars. Last month you had fifty, worth about forty-eight hundred, and even your opening month only had fifty-seven. Thanksgiving week was the busiest week.
+
+The Forgotten God had a great first month, with twenty-four bookings. That's almost level with Grandma Betty's, your most popular room, at twenty-five. The Initiation had nine.
+
+Eight Tiny Reindeer is the one to watch. It has only three bookings since it opened on November twenty-seventh. It runs until January seventeenth, so there's still time to turn that around, and I'll come back to it at the end.
+
+Gift cards are selling too. Six were bought online this month, and the new Gift Cards page went up on November eighteenth.
+
+Now, how people are finding you.
+
+Your Google reviews keep climbing. You now have forty-five, every one of them five stars, up from thirty-two a month ago. And you've replied to every single one. That really helps.
+
+Your Google profile was seen about twelve hundred times in November, and it sent nearly three hundred people to your website. The search that shows your profile most is simply "escape room", which means people who don't know you yet are finding you.
+
+On Google search, you're number one for every search like "escape room Pottstown". Those searches brought seventy-five clicks this month, up from forty-eight. The one that slipped is "escape room near me", which dropped a few places down the page. More reviews and regular Google posts are what move that back up.
+
+AI assistants are finding you too. Ask ChatGPT for an escape room in Pottstown, and it recommends Lock and Logic first, with all your rooms and prices right. ChatGPT sent forty-four visits this month, and two bookings. Microsoft's Copilot mentioned your site fifty-two times in the last month.
+
+One more good sign: last month we couldn't tell where most online bookings came from. That's fixed. Since mid-November, every online booking shows its source, and most come from Google.
+
+A quick word on the behind-the-scenes side. The website was up the whole month with no outages. All eight enquiry emails reached your inbox. The nightly backups ran, and we checked that the latest one holds your real data. The site's software was updated twice this month, and we added a new daily check that your enquiry emails can still be sent.
+
+And one nice surprise: the Epicurean Club's email newsletter linked to your site in its Thanksgiving and December emails, and sent you thirteen visitors. That's free promotion, and probably worth a thank-you.
+
+So, what's next. Three things.
+
+First, give Eight Tiny Reindeer a push before January seventeenth. Post on your Google profile and on Facebook, with a photo and a link to the room page. Use the words "Christmas escape room in Pottstown".
+
+Second, remind people about gift cards before Christmas. A post linking to the Gift Cards page before December twentieth will catch the last-minute shoppers.
+
+Third, keep asking every group for a review. Forty-five five-star reviews is a strong lead, and fresh reviews are what help with "escape room near me".
+
+That's it for December. The full report, with all the charts, is on the docs site. Thanks for listening.
+:::
 
 ### The short version
 
@@ -111,6 +151,7 @@ You're first on Google for every *escape room + Pottstown* search, and those thr
 
 - **ChatGPT** (*"escape room pottstown pa"*): lists Lock & Logic first, with 5 stars, your address and phone, all three 60-minute rooms at $35, Eight Tiny Reindeer (2–4 players, $25), and Tesla's Workshop as coming soon. Its last word: try Lock & Logic first if you're in Pottstown.
 - **ChatGPT sent 44 visits** (19 last month) and **2 bookings**.
+- **Microsoft Copilot cited your site 52 times** in the last 30 days, mostly when people asked about Lock & Logic by name. Last month's report had 12, from its first week of reporting.
 
 ### Where website visitors came from
 
